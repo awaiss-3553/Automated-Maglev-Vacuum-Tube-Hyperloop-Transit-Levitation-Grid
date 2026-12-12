@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1797085015 source:c:\users\user\downloads\automated-maglev-vacuum-tube-hyperloop-transit-levitation-grid\main.cpp
+	<iostream>
+	<string>
+	<iomanip>
+	<exception>
+
